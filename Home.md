@@ -1,0 +1,1 @@
+Hello, this wiki is some notes for my configuration files.
