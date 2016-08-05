@@ -19,6 +19,9 @@ A way to get around this problem is to use the plain `package.el` to install the
 ## NeoVim
 When running `nvim` doesn't seem to download the plugins, make sure there is a `~/.config/nvim` directory and `.vimrc` is linked to it.
 
+## Tmux
+If tmux exists right after it starts, check the `.zshrc` file for the plugins. So far, I've confirmed that the `aws` plugin is the cause of failure if you don't have `awscli` install through `apt-get` or `homebrew`.
+
 ## Outdated version?
 When started from a fresh install. Packages that are available from repos might not be the most recent version (including `el-get`). When something is not loading properly and adding
 ```el
