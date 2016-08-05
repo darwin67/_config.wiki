@@ -16,6 +16,8 @@ origami-<version> is not found on melpha.
 ```
 A way to get around this problem is to use the plain `package.el` to install the plugin instead of just letting `el-get` to install it.
 
+## NeoVim
+When running `nvim` doesn't seem to download the plugins, make sure there is a `~/.config/nvim` directory and `.vimrc` is linked to it.
 
 ## Outdated version?
 When started from a fresh install. Packages that are available from repos might not be the most recent version (including `el-get`). When something is not loading properly and adding
