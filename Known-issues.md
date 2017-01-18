@@ -9,6 +9,12 @@ sudo apt-get install texinfo
 brew install texinfo
 ```
 
+## bzr
+A version control system sponsored by Canonical.
+```
+sudo apt install bzr
+```
+
 ## [Origami][2]
 Origami is used as the syntax folding for emacs. There is one problem when installing that states,
 ```
