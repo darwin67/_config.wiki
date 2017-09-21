@@ -23,6 +23,14 @@ Set font on iTerm or Terminal
 Meslo LG S for Powerline
 ```
 
+Additional resources
+```
+# indicator-multiload
+sudo add-apt-repository ppa:indicator-multiload/stable-daily
+
+# copyq https://github.com/hluk/CopyQ
+sudo add-apt-repository ppa:hluk/copyq
+```
 
 # Searchers and Syntax checking
 ### Searchers
