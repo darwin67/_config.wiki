@@ -1,13 +1,13 @@
 # Dependencies
 ### Ruby
 ```
-sudo apt-get install -y git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev 
+sudo apt-get install -y git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev \
 libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
 ```
 
 ### Python
 ```
-sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev
+sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils
 ```
 
@@ -34,7 +34,6 @@ sudo add-apt-repository ppa:hluk/copyq
 
 # Searchers and Syntax checking
 ### Searchers
-- [highway](https://github.com/tkengo/highway)
 - [the sliver searcher (ag)](https://github.com/ggreer/the_silver_searcher)
 - [the platinum searcher (pt)](https://github.com/monochromegane/the_platinum_searcher) -> installed with zplug
 - [ack](http://beyondgrep.com/)
